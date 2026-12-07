@@ -1,137 +1,96 @@
-```markdown
-# Hi there! I'm Takumi Takahashi 👋
+# Takumi Takahashi
 
-### Full-Stack Software Engineer | Independent Software Developer
+**Full-Stack Software Engineer | Independent Software Developer | AI Developer**
 
-Building modern applications, scalable platforms, and practical digital solutions.
+Building practical, reliable, and scalable digital solutions.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Takumi--Takahashi128-181717?style=for-the-badge&logo=github)](https://github.com/Takumi-Takahashi128)
-![Focus](https://img.shields.io/badge/Focus-Full--Stack%20Development-2563EB?style=for-the-badge)
-![Freelance](https://img.shields.io/badge/Status-Open%20to%20Freelance-16A34A?style=for-the-badge)
+[![GitHub](https://img.shields.io/badge/GitHub-Takumi--Takahashi128-181717?style=flat-square&logo=github)](https://github.com/Takumi-Takahashi128)
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-Hello! I'm **Takumi Takahashi**, a Full-Stack Software Engineer with 2–5 years of professional experience and a Computer Science background from **Kanazawa University (2019–2023)**.
+Hello! I'm **Takumi Takahashi**, a Full-Stack Software Engineer with 2–5 years of professional experience and a degree in Computer Science from **Kanazawa University (2019–2023)**.
 
-I enjoy designing and developing complete software applications, combining frontend interfaces, backend systems, databases, and APIs to create reliable digital products.
+I specialize in building web applications, marketplace platforms, and database-driven systems. I enjoy working across the full development lifecycle, from designing user interfaces to implementing backend functionality and database integration.
 
-### 💡 My Interests
+My approach to software development focuses on practical solutions, maintainable code, and reliable application architecture.
 
-- 🚀 Full-Stack Web Application Development
-- 🛒 E-commerce and Marketplace Platforms
-- 🗄️ Database-Driven Applications
-- ⚙️ Backend Engineering and API Integration
-- 🔐 Application Security and Authentication
-- 📱 Responsive and Mobile-Friendly Applications
-- 🌐 Independent and Freelance Software Development
-
-**My Goal:** To build useful, reliable, and scalable digital products while collaborating with clients and developers worldwide.
+I'm pursuing **freelance and independent software development**, with an interest in collaborating on meaningful projects and helping businesses turn ideas into functional digital products.
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-### Programming Languages
+**Programming Languages**
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
 
-### Frameworks and Runtime
+**Frameworks & Runtime**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-### Core Engineering Areas
+---
 
-- Full-Stack Web Development
-- Frontend and Backend Engineering
-- Database Design and Management
-- API Development and Integration
-- Application Architecture
-- Responsive Web Development
-- Authentication and Authorization
-- Application Testing and Debugging
-- Software Integration and Deployment
+## Development Focus
+
+| Area | Focus |
+|:---|:---|
+| Web Development | Full-stack web applications |
+| Marketplace Systems | E-commerce and marketplace platforms |
+| Backend Development | Application logic and API integration |
+| Database Engineering | SQL and database-driven systems |
+| Software Development | Custom and independent software solutions |
 
 ---
 
-## 🚀 Project Experience and Interests
+## Selected Project Areas
 
-### 🛒 Marketplace Platforms
+**Marketplace Platforms**
 
-Developing marketplace-oriented applications and exploring functionality such as:
+Developing marketplace-oriented applications with product management, user workflows, and database-driven functionality.
 
-- Product catalogs and management
-- User and seller account systems
-- Shopping and order workflows
-- Administrative dashboards
-- Database-driven business operations
+**Web Applications**
 
-### 🌐 Web Applications
+Building modern web applications with frontend interfaces and backend functionality.
 
-- Modern frontend interfaces
-- Backend application functionality
-- API integration
-- Responsive application design
+**Database-Driven Systems**
 
-### 🗄️ Database-Driven Systems
-
-- Relational database design
-- SQL-based data management
-- Database integration
-- Structured application data
+Designing applications that organize, manage, and process structured data.
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Takumi-Takahashi128&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Takumi-Takahashi128&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Takumi-Takahashi128&theme=tokyonight&hide_border=true)
-
----
-
-## 🎓 Education
+## Education
 
 **Kanazawa University**
 
-- Major: Computer Science
-- Study Period: April 2019 – March 2023
+- Degree: Computer Science
+- Period: April 2019 – March 2023
 - Graduation: March 2023
 
 ---
 
-## 🎯 Currently Focused On
+## Professional Interests
 
-- Building full-stack web applications
-- Developing marketplace and e-commerce platforms
-- Improving backend architecture and database design
-- Creating secure and maintainable software
-- Expanding independent software development opportunities
-
----
-
-## 🤝 Let's Connect
-
-I'm interested in:
-
-- Freelance software development
-- Full-stack development projects
-- Marketplace and web application development
-- Software engineering collaborations
-- Innovative technology projects
-
-[![GitHub](https://img.shields.io/badge/GitHub-Takumi--Takahashi128-181717?style=for-the-badge&logo=github)](https://github.com/Takumi-Takahashi128)
+- Independent software development
+- Freelance engineering projects
+- Full-stack application development
+- E-commerce and marketplace solutions
+- Database architecture and application development
+- International software collaboration
 
 ---
 
-### Thanks for visiting my profile! 👋
+## Let's Connect
 
-⭐ **Build with purpose. Engineer with precision. Improve continuously.**
-```
+I'm interested in connecting with clients, developers, and businesses looking for practical software development solutions.
+
+**GitHub:** [@Takumi-Takahashi128](https://github.com/Takumi-Takahashi128)
+
+---
+
+*Engineering with purpose. Building with precision. Improving continuously.*
