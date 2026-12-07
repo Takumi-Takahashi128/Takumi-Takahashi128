@@ -1,5 +1,7 @@
 # Takumi Takahashi
 
+### Engineering intelligent ideas into digital reality.
+
 **Full-Stack Software Engineer | Independent Software Developer | AI Developer**
 
 Building practical, reliable, and scalable digital solutions.
