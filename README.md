@@ -1,6 +1,6 @@
 # I'm Takumi Takahashi
 
-### Full-Stack Software Engineer | Independent Software Developer
+### Full-Stack Software Engineer | Independent Software Developer | AI Developer
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=70A5FD&width=700&lines=Full-Stack+Software+Engineer;Independent+Software+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions)
 
