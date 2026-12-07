@@ -1,18 +1,16 @@
 # Hi there, I'm Takumi Takahashi 👋
 
-\<h3 align="center">Full-Stack Software Engineer | Independent Software Developer\</h3>
+\<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=70A5FD&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer;Independent+Software+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=70A5FD\&center=true\&vCenter=true\&width=700\&lines=Full-Stack+Software+Engineer;Independent+Software+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions)" alt="Typing SVG" />
-\</p>
+### Full-Stack Software Engineer | Independent Software Developer
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Takumi-Takahashi128](https://github.com/Takumi-Takahashi128)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Takumi--Takahashi128-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Takumi--Takahashi128-181717?style=for-the-badge\&logo=github)" alt="GitHub Profile" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Full--Stack%20Development-2563EB?style=for-the-badge](https://img.shields.io/badge/Focus-Full--Stack%20Development-2563EB?style=for-the-badge)" alt="Full Stack Development" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Open%20to%20Freelance-16A34A?style=for-the-badge](https://img.shields.io/badge/Status-Open%20to%20Freelance-16A34A?style=for-the-badge)" alt="Freelance" />
-\</p>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=70A5FD&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer;Independent+Software+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=70A5FD\&center=true\&vCenter=true\&width=700\&lines=Full-Stack+Software+Engineer;Independent+Software+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions)" alt="Typing SVG" />
+
+
+\
+
+
+\</div>
 
 ---
 
@@ -22,7 +20,7 @@ Hello! I'm **Takumi Takahashi**, a Full-Stack Software Engineer with 2–5 years
 
 I enjoy designing and developing complete software applications, combining frontend interfaces, backend systems, databases, and APIs to create reliable digital products.
 
-My interests include:
+### My Interests
 
 - 🚀 Full-Stack Web Application Development
 - 🛒 E-commerce and Marketplace Platforms
@@ -34,7 +32,7 @@ My interests include:
 
 I enjoy transforming ideas into practical software solutions through thoughtful engineering, continuous learning, and problem-solving.
 
-**My goal:** To build useful, reliable, and scalable digital products while collaborating with clients and developers worldwide.
+**My Goal:** To build useful, reliable, and scalable digital products while collaborating with clients and developers worldwide.
 
 ---
 
@@ -42,9 +40,14 @@ I enjoy transforming ideas into practical software solutions through thoughtful 
 
 ### Programming Languages
 
-\<p>   \<img src="[https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)" alt="PHP" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript" />   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python" />   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=databricks\&logoColor=white)" alt="SQL" /> \</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)" alt="PHP" />
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript" />
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python" />
+&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=databricks\&logoColor=white)" alt="SQL" />
+\</p>
 
-### Frameworks & Runtime
+### Frameworks and Runtime
 
 \<p>
 &#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React" />
@@ -59,7 +62,7 @@ I enjoy transforming ideas into practical software solutions through thoughtful 
 
 ## 🚀 Featured Project Areas
 
-| Area                     | Description                                                 |
+| Project Area             | Description                                                 |
 | ------------------------ | ----------------------------------------------------------- |
 | 🛒 Marketplace Platforms | Online shopping platforms and marketplace functionality     |
 | 🌐 Web Applications      | Modern frontend and backend application development         |
@@ -70,9 +73,15 @@ I enjoy transforming ideas into practical software solutions through thoughtful 
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Takumi-Takahashi128&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Takumi-Takahashi128\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Takumi-Takahashi128&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Takumi-Takahashi128\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+\<div align="center">
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Takumi-Takahashi128&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Takumi-Takahashi128\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Takumi-Takahashi128&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Takumi-Takahashi128\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Takumi-Takahashi128&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Takumi-Takahashi128\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" />
+
+\<img src="[https://streak-stats.demolab.com?user=Takumi-Takahashi128&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Takumi-Takahashi128\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
+
+\</div>
 
 ---
 
@@ -100,8 +109,12 @@ I enjoy transforming ideas into practical software solutions through thoughtful 
 
 I'm interested in freelance opportunities, software development collaborations, and innovative technology projects.
 
-\<p align="center">   \<a href="[https://github.com/Takumi-Takahashi128](https://github.com/Takumi-Takahashi128)">     \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github)" alt="Follow on GitHub" />   \</a> \</p>
+\<div align="center">
 
-\<p align="center">   \<b>Thanks for visiting my profile!\</b> \</p>
 
-\<p align="center">   ⭐ \<i>Build with purpose. Engineer with precision. Improve continuously.\</i> \</p>
+
+**Thanks for visiting my profile!**
+
+⭐ *Build with purpose. Engineer with precision. Improve continuously.*
+
+\</div>
