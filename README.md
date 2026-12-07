@@ -2,7 +2,7 @@
 
 ### Engineering intelligent ideas into digital reality.
 
-**Full-Stack Software Engineer | Independent Software Developer | AI Developer**
+**Full-Stack Software Engineer & AI Developer | Independent Software Developer**
 
 Building practical, reliable, and scalable digital solutions.
 
