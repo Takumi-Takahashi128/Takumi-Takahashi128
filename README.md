@@ -10,7 +10,7 @@ Building practical, reliable, and scalable digital solutions.
 
 ## About Me
 
-Hello! I'm **Takumi Takahashi**, a Full-Stack Software Engineer with 2–5 years of professional experience and a degree in Computer Science from **Kanazawa University (2019–2023)**.
+Hello! I'm **Takumi Takahashi**, a Full-Stack Software Engineer with 3 years of professional experience and a degree in Computer Science from **Kanazawa University (2019–2023)**.
 
 I specialize in building web applications, marketplace platforms, and database-driven systems. I enjoy working across the full development lifecycle, from designing user interfaces to implementing backend functionality and database integration.
 
