@@ -11,7 +11,6 @@
 ![Freelance](https://img.shields.io/badge/Status-Open%20to%20Freelance-16A34A?style=for-the-badge)
 
 
-\</div>
 
 ---
 
