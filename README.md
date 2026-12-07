@@ -1,16 +1,13 @@
-# I'm Takumi Takahashi
+```markdown
+# Hi there! I'm Takumi Takahashi 👋
 
-### Full-Stack Software Engineer | Independent Software Developer | AI Developer
+### Full-Stack Software Engineer | Independent Software Developer
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=70A5FD&width=700&lines=Full-Stack+Software+Engineer;Independent+Software+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions)
+Building modern applications, scalable platforms, and practical digital solutions.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Takumi--Takahashi128-181717?style=for-the-badge&logo=github)](https://github.com/Takumi-Takahashi128)
-
 ![Focus](https://img.shields.io/badge/Focus-Full--Stack%20Development-2563EB?style=for-the-badge)
-
 ![Freelance](https://img.shields.io/badge/Status-Open%20to%20Freelance-16A34A?style=for-the-badge)
-
-
 
 ---
 
@@ -20,7 +17,7 @@ Hello! I'm **Takumi Takahashi**, a Full-Stack Software Engineer with 2–5 years
 
 I enjoy designing and developing complete software applications, combining frontend interfaces, backend systems, databases, and APIs to create reliable digital products.
 
-### My Interests
+### 💡 My Interests
 
 - 🚀 Full-Stack Web Application Development
 - 🛒 E-commerce and Marketplace Platforms
@@ -28,60 +25,75 @@ I enjoy designing and developing complete software applications, combining front
 - ⚙️ Backend Engineering and API Integration
 - 🔐 Application Security and Authentication
 - 📱 Responsive and Mobile-Friendly Applications
-- 💡 Independent Software Development
-
-I enjoy transforming ideas into practical software solutions through thoughtful engineering, continuous learning, and problem-solving.
+- 🌐 Independent and Freelance Software Development
 
 **My Goal:** To build useful, reliable, and scalable digital products while collaborating with clients and developers worldwide.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)" alt="PHP" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript" />
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=databricks\&logoColor=white)" alt="SQL" />
-\</p>
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white)
 
 ### Frameworks and Runtime
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" alt="React" />
-&#x20; \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" alt="Node.js" />
-\</p>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-### Development Tools
+### Core Engineering Areas
 
-\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \<img src="[https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" alt="VS Code" /> \</p>
+- Full-Stack Web Development
+- Frontend and Backend Engineering
+- Database Design and Management
+- API Development and Integration
+- Application Architecture
+- Responsive Web Development
+- Authentication and Authorization
+- Application Testing and Debugging
+- Software Integration and Deployment
 
 ---
 
-## 🚀 Featured Project Areas
+## 🚀 Project Experience and Interests
 
-| Project Area             | Description                                                 |
-| ------------------------ | ----------------------------------------------------------- |
-| 🛒 Marketplace Platforms | Online shopping platforms and marketplace functionality     |
-| 🌐 Web Applications      | Modern frontend and backend application development         |
-| 🗄️ Database Systems     | Structured data management and database-driven applications |
-| ⚙️ Custom Software       | Business-oriented software and custom development solutions |
+### 🛒 Marketplace Platforms
+
+Developing marketplace-oriented applications and exploring functionality such as:
+
+- Product catalogs and management
+- User and seller account systems
+- Shopping and order workflows
+- Administrative dashboards
+- Database-driven business operations
+
+### 🌐 Web Applications
+
+- Modern frontend interfaces
+- Backend application functionality
+- API integration
+- Responsive application design
+
+### 🗄️ Database-Driven Systems
+
+- Relational database design
+- SQL-based data management
+- Database integration
+- Structured application data
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Takumi-Takahashi128&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Takumi-Takahashi128&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Takumi-Takahashi128\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Takumi-Takahashi128&layout=compact&theme=tokyonight&hide_border=true)
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Takumi-Takahashi128&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Takumi-Takahashi128\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages" />
-
-\<img src="[https://streak-stats.demolab.com?user=Takumi-Takahashi128&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Takumi-Takahashi128\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" />
-
-\</div>
+![GitHub Streak](https://streak-stats.demolab.com?user=Takumi-Takahashi128&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -90,31 +102,36 @@ I enjoy transforming ideas into practical software solutions through thoughtful 
 **Kanazawa University**
 
 - Major: Computer Science
-- Period: April 2019 – March 2023
+- Study Period: April 2019 – March 2023
 - Graduation: March 2023
 
 ---
 
 ## 🎯 Currently Focused On
 
-- Building full-stack applications
-- Developing marketplace and e-commerce systems
-- Improving software architecture and database design
-- Creating secure and maintainable applications
+- Building full-stack web applications
+- Developing marketplace and e-commerce platforms
+- Improving backend architecture and database design
+- Creating secure and maintainable software
 - Expanding independent software development opportunities
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm interested in freelance opportunities, software development collaborations, and innovative technology projects.
+I'm interested in:
 
-\<div align="center">
+- Freelance software development
+- Full-stack development projects
+- Marketplace and web application development
+- Software engineering collaborations
+- Innovative technology projects
 
+[![GitHub](https://img.shields.io/badge/GitHub-Takumi--Takahashi128-181717?style=for-the-badge&logo=github)](https://github.com/Takumi-Takahashi128)
 
+---
 
-**Thanks for visiting my profile!**
+### Thanks for visiting my profile! 👋
 
-⭐ *Build with purpose. Engineer with precision. Improve continuously.*
-
-\</div>
+⭐ **Build with purpose. Engineer with precision. Improve continuously.**
+```
