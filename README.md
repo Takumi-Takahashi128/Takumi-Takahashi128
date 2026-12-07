@@ -1,4 +1,4 @@
-# Hi there, I'm Takumi Takahashi 👋
+# I'm Takumi Takahashi
 
 ### Full-Stack Software Engineer | Independent Software Developer
 
