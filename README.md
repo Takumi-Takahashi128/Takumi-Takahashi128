@@ -1,13 +1,14 @@
 # Hi there, I'm Takumi Takahashi 👋
 
-\<div align="center">
-
 ### Full-Stack Software Engineer | Independent Software Developer
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=70A5FD&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer;Independent+Software+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=70A5FD\&center=true\&vCenter=true\&width=700\&lines=Full-Stack+Software+Engineer;Independent+Software+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions)" alt="Typing SVG" />
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=70A5FD&width=700&lines=Full-Stack+Software+Engineer;Independent+Software+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions)
 
+[![GitHub](https://img.shields.io/badge/GitHub-Takumi--Takahashi128-181717?style=for-the-badge&logo=github)](https://github.com/Takumi-Takahashi128)
 
-\
+![Focus](https://img.shields.io/badge/Focus-Full--Stack%20Development-2563EB?style=for-the-badge)
+
+![Freelance](https://img.shields.io/badge/Status-Open%20to%20Freelance-16A34A?style=for-the-badge)
 
 
 \</div>
